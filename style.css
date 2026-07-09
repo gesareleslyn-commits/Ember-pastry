@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fdf6f0;
+    color: #3e2c1b;
+}
+
+header {
+    background: #c45a2c;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 3.5em;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #c45a2c;
+    font-size: 2em;
+    border-bottom: 3px solid #c45a2c;
+    padding-bottom: 10px;
+}
+
+.pastry-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.pastry-item {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-left: 5px solid #c45a2c;
+    transition: transform 0.2s;
+}
+
+.pastry-item:hover {
+    transform: scale(1.02);
+}
+
+.pastry-item h3 {
+    margin: 0 0 10px 0;
+    color: #3e2c1b;
+}
+
+.pastry-item p {
+    margin: 0;
+    color: #666;
+}
+
+#about p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+#contact a {
+    color: #c45a2c;
+    font-weight: bold;
+}
+
+footer {
+    background: #3e2c1b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
